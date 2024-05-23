@@ -11,6 +11,6 @@
 7. A página é mostrada para o usuário.
 ### Fluxo Alternativo
 4.1. Caso já tenha visto, o sistema oferece a página já registrada e ignora a nova.
-4.2. Pula para o passo 7.
+> 4.2. Pula para o passo 7.
 ### Fluxo de Exceção
 1.1. O usuário não insere URL.
